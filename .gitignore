@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.project-tools/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# Private meeting notes
+docs/*meeting prep.pdf
